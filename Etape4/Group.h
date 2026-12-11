@@ -12,6 +12,7 @@ protected:
 public:
     Group();
     Group(int id, std::string name);
+    Group(const Group& g) = default;
 
     void setName(std::string name);
     std::string getName() const;

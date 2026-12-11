@@ -13,6 +13,7 @@ protected:
 public:
     Classroom();
     Classroom(int id, std::string name, int seatingCapacity);
+    Classroom(const Classroom& c) = default;
 
     void setName(std::string name);
     std::string getName() const;

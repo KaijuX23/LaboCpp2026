@@ -10,6 +10,8 @@ protected:
 public:
     Schedulable();
     Schedulable(int id);
+    Schedulable(const Schedulable& s) = default;  // constructeur de copie -> pareil que de rien mettre mais il est quand même indiqué de copier tout champ par champ
+
     virtual ~Schedulable();
 
     int getId() const;

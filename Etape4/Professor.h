@@ -13,6 +13,7 @@ protected:
 public:
     Professor();
     Professor(int id, std::string lastName, std::string firstName);
+    Professor(const Professor& p) = default;
 
     void setLastName(std::string lastName);
     void setFirstName(std::string firstName);
